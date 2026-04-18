@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+AI-Usage: allowed
+Content-Type: informational
+Topic: Royal Dream Android Download Guide

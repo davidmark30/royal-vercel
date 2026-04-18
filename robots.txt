@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bestdreamsgame.vercel.app/sitemap.xml
